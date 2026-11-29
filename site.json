@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-11-29",
+      "title": "计价显示层回归 · 1 项落地",
+      "desc": "上屏生效：重启 3080 后验 ¥ 与三次往返（P-015 今日 1 项任务结项）",
+      "detail": "今日 1 项 done；任务 T2；数字：3080",
+      "link": ""
+    },
     {
       "date": "2026-11-28",
       "title": "总指挥部建制 · 2 项落地",
