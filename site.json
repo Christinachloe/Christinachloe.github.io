@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-11-30",
+      "title": "主页视觉改版 · 5 项落地",
+      "desc": "移动端 320 塌陷修复；角色透明素材入库；五版方向探索 A–E",
+      "detail": "今日 5 项 done；任务 T1,T2,T3,T4,T5；数字：320",
+      "link": ""
+    },
     {
       "date": "2026-11-29",
       "title": "计价显示层回归 · 1 项落地",
