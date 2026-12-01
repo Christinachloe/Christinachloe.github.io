@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-01",
+      "title": "主页视觉改版 · 2 项落地",
+      "desc": "按完整批注重做 GitHub 个人主页；按 YG 选定的方向合成终版",
+      "detail": "今日 2 项 done；任务 T6,T7",
+      "link": ""
+    },
     {
       "date": "2026-11-30",
       "title": "主页视觉改版 · 5 项落地",
