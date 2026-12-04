@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-03"
+    "updated": "2026-12-04"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-04",
+      "title": "总指挥部建制 · 1 项落地",
+      "desc": "【巡检异常】守卫旧版实例回归：日志末条 boot 为 v0.16.0(pid34328,12-03T15:22Z)低于0.22.0判据；活进程为0.30.0(pid3088)",
+      "detail": "今日 1 项 done；任务 T109；数字：16.0、12、03、0.22",
+      "link": ""
+    },
     {
       "date": "2026-12-01",
       "title": "主页视觉改版 · 2 项落地",
