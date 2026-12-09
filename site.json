@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-07"
+    "updated": "2026-12-09"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-09",
+      "title": "网页开放 API 反代优先接入 · 5 项落地",
+      "desc": "bridge成品独立验收；OFM配置接入bridge provider；开源网页转API项目选型与下载",
+      "detail": "今日 5 项 done；任务 T3,T5,T6,T7,T8",
+      "link": ""
+    },
     {
       "date": "2026-12-07",
       "title": "面板 UI/UX 重做 · 1 项落地",
