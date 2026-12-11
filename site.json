@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "projects": [
     {
@@ -77,6 +77,13 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-11",
+      "title": "前端撤回测试条目 P-019 后恢复状态 · 1 项落地",
+      "desc": "前端撤回测试条目 P-019 后恢复状态（P-018 今日 1 项任务结项）",
+      "detail": "今日 1 项 done；任务 T1",
+      "link": ""
+    },
     {
       "date": "2026-12-09",
       "title": "网页开放 API 反代优先接入 · 5 项落地",
