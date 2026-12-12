@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   "projects": [
     {
@@ -77,6 +77,20 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-12",
+      "title": "总指挥部建制 · 1 项落地",
+      "desc": "基础设施自启与巡检静音（8790/57841 随 dsh web、两条兜底封存、3080 假告警）",
+      "detail": "今日 1 项 done；任务 T113；数字：8790/57841、3080",
+      "link": ""
+    },
+    {
+      "date": "2026-12-12",
+      "title": "思维空位 · 1 项落地",
+      "desc": "规则 v0 落盘（空位 + 六条触发→动作 + 三条判据）（P-022 今日 1 项任务结项）",
+      "detail": "今日 1 项 done；任务 T1",
+      "link": ""
+    },
     {
       "date": "2026-12-11",
       "title": "前端撤回测试条目 P-019 后恢复状态 · 1 项落地",
