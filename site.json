@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-15",
+      "title": "Web 端 0.3 随重启拉起 · 2 项落地",
+      "desc": "探路任务 target 绑回 session-7ca6518a（不重启3081）；重启链补拉 DSH 0.3 Web(3082)",
+      "detail": "今日 2 项 done；任务 T1,T2；数字：7、3081、0.3、3082",
+      "link": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "生活部·待办面板 · 2 项落地",
+      "desc": "待办面板 v1 规格缺口：rollover 清 dueDate + 今日→未来 GUI 日期入口；待办面板 v1（小鱼实现，lead 定规格+验收）",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
+    {
+      "date": "2026-12-15",
+      "title": "总指挥部建制 · 1 项落地",
+      "desc": "【巡检异常】P-021 生活部·待办面板 进行中0% 停滞77.7h 未指派，需派单",
+      "detail": "今日 1 项 done；任务 T114；数字：0%、77.7h",
+      "link": ""
+    },
     {
       "date": "2026-12-12",
       "title": "总指挥部建制 · 1 项落地",
