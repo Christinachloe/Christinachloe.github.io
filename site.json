@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-15"
+    "updated": "2026-12-16"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-16",
+      "title": "dsh-agent-fold 适配 DSH 0.3 Web · 3 项落地",
+      "desc": "核查0.3客户端插件差异并更新agent-fold；T4 三项截图自验（只读，Edge-Bot 后台）；agent-fold 三点UI优化：子代理会话面板消失/官方原版折叠/全部展开不左对齐",
+      "detail": "今日 3 项 done；任务 T1,T4,T5；数字：0.3",
+      "link": ""
+    },
+    {
+      "date": "2026-12-16",
+      "title": "平板相册整理 · 3 项落地",
+      "desc": "USB连接清点+自带整理功能+GLM-4.6V识图试跑；无线ADB相册清点与方案；vivo相册建相册+移动分类（待删除/表情包/其他）",
+      "detail": "今日 3 项 done；任务 T1,T2,T3；数字：4.6",
+      "link": ""
+    },
+    {
+      "date": "2026-12-16",
+      "title": "探路 2026-12-16 处置 · 3 项落地",
+      "desc": "账本契约与数据修复（deadline/P-010/cancelled/withdrawn）；机器本体只读诊断（孤儿/explorer/计划任务）",
+      "detail": "今日 3 项 done；任务 T1,T2,T3",
+      "link": ""
+    },
     {
       "date": "2026-12-15",
       "title": "Web 端 0.3 随重启拉起 · 2 项落地",
