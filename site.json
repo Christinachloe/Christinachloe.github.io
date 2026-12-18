@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-18",
+      "title": "工具定义按需自取插件 + 3082 专用web · 3 项落地",
+      "desc": "从零独立目录测试端(3082)+自动导入模型provider配置；修3082 forbidden+静态索引表+tool_load负面用例；工具按需自取插件+3082专用web拉起验收",
+      "detail": "今日 3 项 done；任务 T1,T2,T3；数字：3082",
+      "link": ""
+    },
+    {
+      "date": "2026-12-18",
+      "title": "反代总指挥2号 deepseek-v4.1-flash-1214 前端不吐字卡住 · 3 项落地",
+      "desc": "YG重启后验证 auto 生效（1214/wanapis）；billion-context 加 upstreamProxyMode=auto + 查 wanapis 同类问题",
+      "detail": "今日 3 项 done；任务 T1,T2,T3；数字：1214、upstreamProxyMode=auto、502",
+      "link": ""
+    },
+    {
+      "date": "2026-12-18",
+      "title": "FreeLLMAPI等4项调研 · 2 项落地",
+      "desc": "FreeLLMAPI 本机试装冒烟(端口3137,不填key,用完清理)；调研 FreeLLMAPI/free-llm-api-resources/GitHub Models/OmniRoute",
+      "detail": "今日 2 项 done；任务 T1,T2；数字：3137",
+      "link": ""
+    },
     {
       "date": "2026-12-17",
       "title": "会话3aa1c17c空正文诊断 · 4 项落地",
