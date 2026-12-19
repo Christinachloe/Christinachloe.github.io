@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-19",
+      "title": "工具定义按需自取插件 + 3082 专用web · 9 项落地",
+      "desc": "3081启动日志落盘(rc4升级不覆盖)+rc4升级覆盖清单与升级后复查清单；YG重启3081后验收:路线A按需工具(首包11 tools/组切换/tool_load真调)+仅本机重启后可用性",
+      "detail": "今日 9 项 done；任务 T4,T5,T6,T8,T9,T10…；数字：3081、11、0.3、13",
+      "link": ""
+    },
+    {
+      "date": "2026-12-19",
+      "title": "声纹确认试点 + 类Skydive语音入口可行性 · 1 项落地",
+      "desc": "声纹试点+类Skydive可行性(读mic_listen/voice_inject, 不动off开关)",
+      "detail": "今日 1 项 done；任务 T1",
+      "link": ""
+    },
+    {
+      "date": "2026-12-19",
+      "title": "判据仪器修复 check_burn静默绿灯+context_econ文案 · 1 项落地",
+      "desc": "修 patrol.py check_burn + context_econ 文案",
+      "detail": "今日 1 项 done；任务 T1",
+      "link": ""
+    },
     {
       "date": "2026-12-18",
       "title": "工具定义按需自取插件 + 3082 专用web · 3 项落地",
