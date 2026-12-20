@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-20",
+      "title": "声纹确认试点 + 类Skydive语音入口可行性 · 5 项落地",
+      "desc": "声纹重注册(新录6句,纯新centroid,阈值0.67)；声纹校准(YG4段录音)+专用语音会话钉死+voice_inject改读3081 token源",
+      "detail": "今日 5 项 done；任务 T2,T4,T5,T6,T7；数字：0.67、3081",
+      "link": ""
+    },
+    {
+      "date": "2026-12-20",
+      "title": "bc插件现状与指定会话压缩失效排查 · 2 项落地",
+      "desc": "常驻工具补compress: 改dsh-tool-on-demand RESIDENT + 对a846会话立即放行context组",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
+    {
+      "date": "2026-12-20",
+      "title": "安全退出脚本适配0.3 · 1 项落地",
+      "desc": "修 dsh_safe_exit.vbs 适配0.3(3081宿主+3080代理)",
+      "detail": "今日 1 项 done；任务 T1；数字：0.3、3081、3080",
+      "link": ""
+    },
     {
       "date": "2026-12-19",
       "title": "工具定义按需自取插件 + 3082 专用web · 9 项落地",
