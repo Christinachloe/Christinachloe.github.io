@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-20"
+    "updated": "2026-12-21"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-21",
+      "title": "OFM v3.2.1 兼容试装 · 4 项落地",
+      "desc": "OFM 生产数据 22:55:54 变更 writer 只读诊断 + 3081 是否热加载；OFM v3.2.1 装入当前 deskweb（不重启宿主）",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：22:55:54、3081、2.1、3082",
+      "link": ""
+    },
+    {
+      "date": "2026-12-21",
+      "title": "cs_radar6.py 黑框弹窗修复 · 3 项落地",
+      "desc": "cs_tts.py SAPI 回退隐藏启动：止住可见 PowerShell 空窗；发布：重启 cs_radar6.py 到修复版并确认无闪烁窗",
+      "detail": "今日 3 项 done；任务 T1,T2,T3",
+      "link": ""
+    },
+    {
+      "date": "2026-12-21",
+      "title": "频道窗作战页返工(达到网页版v2可用度) · 2 项落地",
+      "desc": "发布：重启真实频道窗并做活体回归(滚轮/点击/群聊/待办)；作战页返工：嵌入网页版或等效交互版",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
     {
       "date": "2026-12-20",
       "title": "声纹确认试点 + 类Skydive语音入口可行性 · 5 项落地",
