@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-22",
+      "title": "验收闸门与账本出口修复 · 4 项落地",
+      "desc": "按YG授权执行账本清账：17锚点回填A / D-010挂P-062并裁决C / 取消P-022与P-049；账本出口补齐只读提案（D-010/review 验收证据）",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：17、010、062、022",
+      "link": ""
+    },
+    {
+      "date": "2026-12-22",
+      "title": "7864 系统提示词出口白名单可行性 · 3 项落地",
+      "desc": "P-084/T3 发布B：重启7864/7863并端到端验证；P-084/T2 实施B：7864/7863 DSH system提示词白名单；7864 系统提示词白名单可行性（只读）",
+      "detail": "今日 3 项 done；任务 T1,T2,T3；数字：7864/7863",
+      "link": ""
+    },
+    {
+      "date": "2026-12-22",
+      "title": "语音断句修复与免费TTS候选调研 · 4 项落地",
+      "desc": "OneCore 中文音色试听样音（Huihui/Kangkang/Yaoyao）；断句改回句末强标点（不按逗号切）；免费快速 TTS 候选调研（edge-tts 之外）",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4",
+      "link": ""
+    },
     {
       "date": "2026-12-21",
       "title": "OFM v3.2.1 兼容试装 · 4 项落地",
