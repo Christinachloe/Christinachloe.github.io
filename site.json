@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-22"
+    "updated": "2026-12-23"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-23",
+      "title": "DSH文件右键菜单打开资源管理器无响应修复 · 8 项落地",
+      "desc": "并行为P-106/T7准备可用的备选修复补丁（仅暂存，不改生产）；复核新factory来源并清理无窗口残留后观察2分钟；清理P-106测试遗留explorer进程并复核现场",
+      "detail": "今日 8 项 done；任务 T1,T2,T3,T4,T5,T6…；数字：106、2",
+      "link": ""
+    },
+    {
+      "date": "2026-12-23",
+      "title": "旧红项与闸门余红清零 · 4 项落地",
+      "desc": "查全局闸门 8路并行 intake FAIL 与迁移v2 SKIP；修 hq.py next 推已取消 P-049/T1 的口径 bug；更新 P-008 陈旧发布单字段与状态",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：8路",
+      "link": ""
+    },
+    {
+      "date": "2026-12-23",
+      "title": "旧绿灯重验与闸门断言修复 · 4 项落地",
+      "desc": "8 个旧绿灯项目逐项重验；P-017/T1 补丁漂移复位与工具复跑；修 acceptance.sh handoff 行数断言",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：8 个",
+      "link": ""
+    },
     {
       "date": "2026-12-22",
       "title": "验收闸门与账本出口修复 · 4 项落地",
