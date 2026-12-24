@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-24",
+      "title": "dsml-guard 思维链泄露排查 · 5 项落地",
+      "desc": "近72h思维链泄露样本取证与guard日志对照；YG批准：关闭Timeline自动报告；锁定泄漏源旁路配置并预置止损补丁（不执行）",
+      "detail": "今日 5 项 done（成果 4 条，另 1 条为巡检/阻塞类）；任务 T1,T2,T3,T6；数字：72h",
+      "link": ""
+    },
+    {
+      "date": "2026-12-24",
+      "title": "华灯角色扮演配置与模型选型 · 4 项落地",
+      "desc": "智谱embedding-3官方接入华灯并实测；华灯真机：盘清皓悦国模12模型并配置为角色扮演就绪；本机可用模型盘点与角色扮演选型调研",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T6；数字：3、12",
+      "link": ""
+    },
+    {
+      "date": "2026-12-24",
+      "title": "高权限任务与异常网络形态只读核查 · 2 项落地",
+      "desc": "uu_neths表外别名与57873扫描及高权限Temp任务只读核查；按YG决定处置DubaCleanup高权限任务",
+      "detail": "今日 2 项 done；任务 T1,T2；数字：57873",
+      "link": ""
+    },
     {
       "date": "2026-12-23",
       "title": "DSH文件右键菜单打开资源管理器无响应修复 · 8 项落地",
