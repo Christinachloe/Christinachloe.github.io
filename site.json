@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-25",
+      "title": "输出token上限与自动续写排查 · 5 项落地",
+      "desc": "B方案：tianjige-free retryPolicy改normal+maxRetries:1；实施方案A：guard判空trim+每步1次重试额度",
+      "detail": "今日 5 项 done；任务 T1,T2,T3,T4,T5；数字：1次",
+      "link": ""
+    },
+    {
+      "date": "2026-12-25",
+      "title": "DSH/bc内存膨胀归因与自动回收 · 4 项落地",
+      "desc": "重启后现场验收：bc 1GiB预算+guard 0.34.0；宿主受控自动重启脚本+夜间计划（适配3081，干测）",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：0.34、3081、bc配置sessions.residentMaxBytes=1GiB",
+      "link": ""
+    },
+    {
+      "date": "2026-12-25",
+      "title": "对话内分阶段思考总结原型 · 3 项落地",
+      "desc": "生产接入与回滚设计（guard 0.34.1 共存）；独立边界测试与对抗审查（增量标记解析）；调研DSH钩子并出分阶段思考总结原型",
+      "detail": "今日 3 项 done；任务 T1,T3,T4；数字：0.34、1",
+      "link": ""
+    },
     {
       "date": "2026-12-24",
       "title": "dsml-guard 思维链泄露排查 · 5 项落地",
