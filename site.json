@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-28",
+      "title": "平板同WiFi浏览器访问DSH Web · 4 项落地",
+      "desc": "现役3081同源LAN前端只读方案；现役3081同源LAN前端方案与实施；L1同源反代实施与实机验收",
+      "detail": "今日 4 项 done；任务 T1,T2,T3,T4；数字：3081",
+      "link": ""
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Freefall本地语音A+ · 5 项落地",
+      "desc": "零弹窗拉起Freefall brain与A+实机验收；Freefall自动重启与补丁生效核查；A+最小补丁落盘与离线复验",
+      "detail": "今日 5 项 done；任务 T1,T2,T3,T4,T5",
+      "link": ""
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Freefall可直接上手使用 · 3 项落地",
+      "desc": "B1 busy对抗现役实机验收；B2 owner-token零弹窗握手；B3语音转写与门控dry-run",
+      "detail": "今日 3 项 done；任务 T2,T3,T4",
+      "link": ""
+    },
     {
       "date": "2026-12-27",
       "title": "桌面端入口修复与内存崩溃时序归因 · 2 项落地",
