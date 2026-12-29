@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-29",
+      "title": "FreeLLMAPI等4项调研 · 2 项落地",
+      "desc": "执行A档37个低质模型停用；低质/听不懂人话模型实测筛除（exec-freellmapi-global-priority）",
+      "detail": "今日 2 项 done；任务 T5,T6；数字：37个",
+      "link": ""
+    },
+    {
+      "date": "2026-12-29",
+      "title": "freefall现状与卡顿风险盘点 · 2 项落地",
+      "desc": "freefall盘点；freefall盘点重派（P-237 今日 2 项任务结项）",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
+    {
+      "date": "2026-12-29",
+      "title": "PicACG四目录识别与分类搬运 · 2 项落地",
+      "desc": "按创建时间重排长短篇漫画编号；PicACG四目录识别与分类搬运",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
     {
       "date": "2026-12-28",
       "title": "平板同WiFi浏览器访问DSH Web · 4 项落地",
