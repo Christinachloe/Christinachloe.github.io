@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-30",
+      "title": "全部模型TTFT响应最快横评 · 3 项落地",
+      "desc": "扩大范围实测TOP-5视觉模型TTFT(纯文本基线+1小图)；DSH Web端+WorkBuddy全量非过时视觉模型TTFT实测；模型清单与TTFT测试口径盘点",
+      "detail": "今日 3 项 done；任务 T1,T3,T4；数字：5、1",
+      "link": ""
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Win键失灵诊断与修复 · 2 项落地",
+      "desc": "仅左Win键无信号深度溯源与可逆修复；Win键失灵只读诊断（P-252 今日 2 项任务结项）",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Deepgram实时语音与Google AI Studio可用模型核验 · 2 项落地",
+      "desc": "Deepgram实时语音模型只读盘点与Freefall对接可行性；Google AI Studio key可用模型清单只读核验",
+      "detail": "今日 2 项 done；任务 T1,T2",
+      "link": ""
+    },
     {
       "date": "2026-12-29",
       "title": "FreeLLMAPI等4项调研 · 2 项落地",
