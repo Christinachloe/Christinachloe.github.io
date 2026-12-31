@@ -14,7 +14,7 @@
         "url": "https://github.com/Christinachloe/Christinachloe.github.io/issues"
       }
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   "projects": [
     {
@@ -77,6 +77,27 @@
     }
   ],
   "works": [
+    {
+      "date": "2026-12-31",
+      "title": "C盘两工作区搬迁至D盘执行 · 2 项落地",
+      "desc": "QQbot封存工作区迁至D盘与引用改指；launch.ps1回滚备份移归档目录",
+      "detail": "今日 2 项 done；任务 T2,T3",
+      "link": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "8890启动后弹窗闪烁溯源 · 1 项落地",
+      "desc": "8890后弹窗闪烁只读溯源（P-253 今日 1 项任务结项）",
+      "detail": "今日 1 项 done；任务 T1；数字：8890",
+      "link": ""
+    },
+    {
+      "date": "2026-12-31",
+      "title": "豆包工作终端确认弹窗免确认方案 · 1 项落地",
+      "desc": "豆包终端确认弹窗来源与免确认开关只读调研（P-261 今日 1 项任务结项）",
+      "detail": "今日 1 项 done；任务 T1",
+      "link": ""
+    },
     {
       "date": "2026-12-30",
       "title": "全部模型TTFT响应最快横评 · 3 项落地",
